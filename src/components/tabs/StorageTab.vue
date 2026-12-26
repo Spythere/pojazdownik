@@ -146,6 +146,7 @@ export default defineComponent({
 .storage-tab {
   display: grid;
   grid-template-rows: auto 1fr;
+  gap: 1em;
   overflow: hidden;
 }
 
@@ -155,7 +156,6 @@ export default defineComponent({
 
 .tab_content {
   overflow: auto;
-  margin-top: 1em;
   position: relative;
 }
 
